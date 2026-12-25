@@ -1,7 +1,7 @@
 {
   "app": "SL Market Friend",
   "tz": "Asia/Colombo",
-  "lastUpdated": "2026-12-24T13:19:11+05:30",
+  "lastUpdated": "2026-12-25T13:31:27+05:30",
   "sources": {
     "fuel": "https://ceypetco.gov.lk/marketing-sales/",
     "fx": "https://open.er-api.com/v6/latest/USD",
@@ -31,29 +31,29 @@
   },
   "fx": {
     "usd_lkr_spot": {
-      "indicative": 333.2406,
+      "indicative": 333.1622,
       "buy": null,
       "sell": null
     },
     "gbp_lkr": {
-      "indicative": 424.9694,
+      "indicative": 425.8567,
       "buy": null,
       "sell": null
     },
     "eur_lkr": {
-      "indicative": 355.8377,
+      "indicative": 356.6009,
       "buy": null,
       "sell": null
     }
   },
   "gold": {
-    "lkr_per_gram_24k": 39134.79,
-    "lkr_per_gram_22k": 35873.55,
+    "lkr_per_gram_24k": 38957.3,
+    "lkr_per_gram_22k": 35710.86,
     "notes": "Indicative rates; jewellery shop rates may vary."
   },
   "debug": {
     "updatedBy": "github-actions",
-    "runAt": "2026-12-24T13:19:11+05:30",
+    "runAt": "2026-12-25T13:31:27+05:30",
     "scriptVersion": "v5-api-based-2025-12-30"
   }
 }
